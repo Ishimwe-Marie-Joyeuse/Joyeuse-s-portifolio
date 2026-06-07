@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ishimwe Marie Joyeuse | Software Engineer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">MJ<span>.</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+      <div class="blob blob1"></div>
+      <div class="blob blob2"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">Ishimwe Marie <span>Joyeuse</span></h1>
+      <div class="hero-typewriter">
+        <span id="typewriter"></span><span class="cursor">|</span>
+      </div>
+      <p class="hero-intro">
+        A Software Engineering student passionate about developing reliable and scalable software solutions.
+        I specialize in backend development with Python, Django, and Java, transforming ideas into impactful digital products.
+      </p>
+      <div class="hero-buttons">
+        <a href="cv.pdf" download class="btn btn-primary"><i class="fas fa-download"></i> Download CV</a>
+        <a href="#projects" class="btn btn-secondary"><i class="fas fa-code"></i> View Projects</a>
+        <a href="#contact" class="btn btn-outline"><i class="fas fa-envelope"></i> Contact Me</a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com/Ishimwe-Marie-Joyeuse/" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/ishimwe-marie-joyeuse-055b84329/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="mailto:mjoyeuseishimwe@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="image-frame">
+        <img src="professional photo.png" alt="Professional photo of Marie Joyeuse" onerror="this.style.display='none'; this.parentElement.classList.add('no-image')" />
+        <div class="image-placeholder"><i class="fas fa-user"></i></div>
+      </div>
+      <div class="floating-badge badge1"><i class="fab fa-python"></i> Python</div>
+      <div class="floating-badge badge2"><i class="fab fa-java"></i> Java</div>
+      <div class="floating-badge badge3"><i class="fas fa-database"></i> Django</div>
+    </div>
+    <a href="#about" class="scroll-down"><i class="fas fa-chevron-down"></i></a>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get To Know Me</span>
+        <h2 class="section-title">About <span>Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <h3>Who I Am</h3>
+          <p>I am a Software Engineering student with hands-on experience in software development, database design, and web application development. My interests include backend engineering, system analysis, API development, and solving real-world problems through technology.</p>
+          <p>Through my internship at the Rwanda Revenue Authority and training at Solvit Africa, I have strengthened my technical, analytical, and collaborative skills while working on practical software solutions.</p>
+          <div class="about-stats">
+            <div class="stat"><span class="stat-num">5+</span><span class="stat-label">Projects</span></div>
+            <div class="stat"><span class="stat-num">2</span><span class="stat-label">Internships</span></div>
+            <div class="stat"><span class="stat-num">3+</span><span class="stat-label">Fellowships</span></div>
+          </div>
+        </div>
+        <div class="about-cards reveal">
+          <h3>What I Do</h3>
+          <div class="what-i-do-grid">
+            <div class="what-card"><i class="fas fa-server"></i><span>Backend Development</span></div>
+            <div class="what-card"><i class="fas fa-globe"></i><span>Web Application Development</span></div>
+            <div class="what-card"><i class="fas fa-database"></i><span>Database Design & Management</span></div>
+            <div class="what-card"><i class="fas fa-plug"></i><span>REST API Development</span></div>
+            <div class="what-card"><i class="fas fa-code"></i><span>Software Engineering</span></div>
+            <div class="what-card"><i class="fas fa-sitemap"></i><span>System Analysis & Design</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section section-dark" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">Technical <span>Skills</span></h2>
+      </div>
+      <div class="skills-tabs">
+        <button class="tab-btn active" data-tab="languages">Languages</button>
+        <button class="tab-btn" data-tab="web">Web Tech</button>
+        <button class="tab-btn" data-tab="backend">Backend</button>
+        <button class="tab-btn" data-tab="databases">Databases</button>
+        <button class="tab-btn" data-tab="tools">Tools</button>
+        <button class="tab-btn" data-tab="soft">Soft Skills</button>
+      </div>
+      <div class="tab-content active" id="tab-languages">
+        <div class="skills-grid">
+          <div class="skill-chip"><i class="fab fa-java"></i> Java</div>
+          <div class="skill-chip"><i class="fab fa-python"></i> Python</div>
+          <div class="skill-chip"><i class="fab fa-js"></i> JavaScript</div>
+          <div class="skill-chip"><i class="fab fa-php"></i> PHP</div>
+          <div class="skill-chip"><i class="fas fa-code"></i> C++</div>
+          <div class="skill-chip"><i class="fas fa-code"></i> C</div>
+        </div>
+      </div>
+      <div class="tab-content" id="tab-web">
+        <div class="skills-grid">
+          <div class="skill-chip"><i class="fab fa-html5"></i> HTML5</div>
+          <div class="skill-chip"><i class="fab fa-css3-alt"></i> CSS3</div>
+          <div class="skill-chip"><i class="fab fa-react"></i> React</div>
+          <div class="skill-chip"><i class="fas fa-wind"></i> Tailwind CSS</div>
+          <div class="skill-chip"><i class="fab fa-python"></i> Django</div>
+        </div>
+      </div>
+      <div class="tab-content" id="tab-backend">
+        <div class="skills-grid">
+          <div class="skill-chip"><i class="fab fa-java"></i> Java / Spring Boot</div>
+          <div class="skill-chip"><i class="fab fa-python"></i> Django</div>
+          <div class="skill-chip"><i class="fab fa-node-js"></i> Node.js</div>
+          <div class="skill-chip"><i class="fab fa-php"></i> PHP</div>
+        </div>
+      </div>
+      <div class="tab-content" id="tab-databases">
+        <div class="skills-grid">
+          <div class="skill-chip"><i class="fas fa-database"></i> MySQL</div>
+          <div class="skill-chip"><i class="fas fa-database"></i> PostgreSQL</div>
+        </div>
+      </div>
+      <div class="tab-content" id="tab-tools">
+        <div class="skills-grid">
+          <div class="skill-chip"><i class="fab fa-git-alt"></i> Git</div>
+          <div class="skill-chip"><i class="fab fa-github"></i> GitHub</div>
+          <div class="skill-chip"><i class="fas fa-code"></i> VS Code</div>
+          <div class="skill-chip"><i class="fas fa-brain"></i> IntelliJ IDEA</div>
+          <div class="skill-chip"><i class="fas fa-paper-plane"></i> Postman</div>
+        </div>
+      </div>
+      <div class="tab-content" id="tab-soft">
+        <div class="skills-grid">
+          <div class="skill-chip"><i class="fas fa-lightbulb"></i> Problem Solving</div>
+          <div class="skill-chip"><i class="fas fa-crown"></i> Leadership</div>
+          <div class="skill-chip"><i class="fas fa-comments"></i> Communication</div>
+          <div class="skill-chip"><i class="fas fa-users"></i> Teamwork</div>
+          <div class="skill-chip"><i class="fas fa-sync-alt"></i> Adaptability</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section class="section" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My Journey</span>
+        <h2 class="section-title">Work <span>Experience</span></h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3>Software Development Intern</h3>
+                <p class="timeline-org"><i class="fas fa-building"></i> Rwanda Revenue Authority</p>
+              </div>
+              <span class="timeline-date"><i class="fas fa-calendar"></i> Jan 2026 – Present</span>
+            </div>
+            <ul class="timeline-duties">
+              <li>Supported the analysis and evaluation of digital taxpayer management systems used in national tax administration and compliance processes.</li>
+              <li>Contributed technical recommendations for system improvements to enhance efficiency, transparency, and service delivery.</li>
+              <li>Conducted research and developed a final-year project while collaborating with professionals across departments.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>System Analysis</span><span>Research</span><span>Software Engineering</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3>Python & Django Trainee — Code2Connect Her Fellowship</h3>
+                <p class="timeline-org"><i class="fas fa-building"></i> Solvit Africa</p>
+              </div>
+              <span class="timeline-date"><i class="fas fa-calendar"></i> Mar 2026 – Present</span>
+            </div>
+            <ul class="timeline-duties">
+              <li>Developed database-driven web applications using Python and Django while applying software engineering best practices.</li>
+              <li>Built backend functionalities including authentication systems, CRUD operations, and REST APIs.</li>
+              <li>Collaborated on team projects and participated in mentorship sessions to strengthen technical and professional skills.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Python</span><span>Django</span><span>REST APIs</span><span>Mentorship</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3>Aspire Leadership Program (ALP) Participant</h3>
+                <p class="timeline-org"><i class="fas fa-globe"></i> Aspire Institute (Virtual)</p>
+              </div>
+              <span class="timeline-date"><i class="fas fa-calendar"></i> Apr 2026 – Present</span>
+            </div>
+            <ul class="timeline-duties">
+              <li>Participating in a global leadership development program focused on leadership, communication, professional growth, and career readiness.</li>
+              <li>Engaging in virtual collaboration with an international network of emerging leaders.</li>
+              <li>Developing leadership, teamwork, and problem-solving skills through structured learning and mentorship activities.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Leadership</span><span>Communication</span><span>Professional Growth</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section section-dark" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I've Built</span>
+        <h2 class="section-title">Featured <span>Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <div class="project-card reveal" onclick="openModal('modal1')">
+          <div class="project-card-top">
+            <div class="project-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+            <div class="project-links" onclick="event.stopPropagation()">
+              <a href="#" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" target="_blank" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>Taxpayer Compliance Monitoring System</h3>
+          <p>A system to monitor taxpayer compliance and improve communication through automated notifications and reporting.</p>
+          <div class="project-tech">
+            <span>Java</span><span>Spring Boot</span><span>MySQL</span>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card reveal" onclick="openModal('modal2')">
+          <div class="project-card-top">
+            <div class="project-icon"><i class="fas fa-tools"></i></div>
+            <div class="project-links" onclick="event.stopPropagation()">
+              <a href="#" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" target="_blank" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>Home Maintenance Services Booking System</h3>
+          <p>A web platform connecting customers with service providers for online booking and management of maintenance services.</p>
+          <div class="project-tech">
+            <span>PHP</span><span>MySQL</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card reveal" onclick="openModal('modal3')">
+          <div class="project-card-top">
+            <div class="project-icon"><i class="fas fa-users"></i></div>
+            <div class="project-links" onclick="event.stopPropagation()">
+              <a href="#" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3>Study Group Matcher System</h3>
+          <p>A desktop application matching students into study groups based on courses and academic interests.</p>
+          <div class="project-tech">
+            <span>Java Swing</span><span>JDBC</span><span>MySQL</span>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card reveal" onclick="openModal('modal4')">
+          <div class="project-card-top">
+            <div class="project-icon"><i class="fas fa-heartbeat"></i></div>
+            <div class="project-links" onclick="event.stopPropagation()">
+              <a href="#" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3>Body Insight BMI Health Advisor</h3>
+          <p>A health management system that calculates BMI, stores health records, and provides personalized health insights.</p>
+          <div class="project-tech">
+            <span>PHP</span><span>MySQL</span><span>HTML</span><span>CSS</span>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="project-card reveal" onclick="openModal('modal5')">
+          <div class="project-card-top">
+            <div class="project-icon"><i class="fas fa-graduation-cap"></i></div>
+            <div class="project-links" onclick="event.stopPropagation()">
+              <a href="#" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3>Student Registration Management System</h3>
+          <p>A student management system implementing OOP principles: abstraction, inheritance, encapsulation, and polymorphism.</p>
+          <div class="project-tech">
+            <span>Java</span><span>OOP</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECT MODALS ===== -->
+  <div class="modal-overlay" id="modal1" onclick="closeModal('modal1')">
+    <div class="modal" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal('modal1')"><i class="fas fa-times"></i></button>
+      <div class="modal-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+      <h2>Taxpayer Compliance Monitoring & Communication System</h2>
+      <div class="modal-section"><h4><i class="fas fa-exclamation-circle"></i> Problem</h4><p>Tax authorities lacked an automated way to monitor taxpayer compliance and communicate effectively with taxpayers regarding filing deadlines and violations.</p></div>
+      <div class="modal-section"><h4><i class="fas fa-lightbulb"></i> Solution</h4><p>Built a centralized system that tracks compliance status, sends automated notifications, and generates compliance reports for administrators.</p></div>
+      <div class="modal-section"><h4><i class="fas fa-code"></i> Technologies</h4><div class="project-tech"><span>Java</span><span>Spring Boot</span><span>MySQL</span></div></div>
+      <div class="modal-section"><h4><i class="fas fa-star"></i> Features</h4><ul><li>Automated compliance monitoring dashboard</li><li>Email/SMS notification system for taxpayers</li><li>Reporting and analytics module</li><li>Role-based access control</li></ul></div>
+      <div class="modal-actions">
+        <a href="#" target="_blank" class="btn btn-primary"><i class="fab fa-github"></i> GitHub</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="modal2" onclick="closeModal('modal2')">
+    <div class="modal" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal('modal2')"><i class="fas fa-times"></i></button>
+      <div class="modal-icon"><i class="fas fa-tools"></i></div>
+      <h2>Home Maintenance Services Booking System</h2>
+      <div class="modal-section"><h4><i class="fas fa-exclamation-circle"></i> Problem</h4><p>Customers had no easy way to find and book home maintenance service providers, leading to inefficiency and poor service management.</p></div>
+      <div class="modal-section"><h4><i class="fas fa-lightbulb"></i> Solution</h4><p>Developed a web platform that connects customers with verified service providers and enables seamless online booking and management.</p></div>
+      <div class="modal-section"><h4><i class="fas fa-code"></i> Technologies</h4><div class="project-tech"><span>PHP</span><span>MySQL</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+      <div class="modal-section"><h4><i class="fas fa-star"></i> Features</h4><ul><li>Service provider listings and search</li><li>Online booking and scheduling</li><li>Customer and provider dashboards</li><li>Booking status tracking</li></ul></div>
+      <div class="modal-actions">
+        <a href="#" target="_blank" class="btn btn-primary"><i class="fab fa-github"></i> GitHub</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="modal3" onclick="closeModal('modal3')">
+    <div class="modal" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal('modal3')"><i class="fas fa-times"></i></button>
+      <div class="modal-icon"><i class="fas fa-users"></i></div>
+      <h2>Study Group Matcher System</h2>
+      <div class="modal-section"><h4><i class="fas fa-exclamation-circle"></i> Problem</h4><p>Students struggled to find compatible study partners with shared courses and interests, reducing collaborative learning opportunities.</p></div>
+      <div class="modal-section"><h4><i class="fas fa-lightbulb"></i> Solution</h4><p>Built a desktop application that uses course and interest data to intelligently match students into suitable study groups.</p></div>
+      <div class="modal-section"><h4><i class="fas fa-code"></i> Technologies</h4><div class="project-tech"><span>Java Swing</span><span>JDBC</span><span>MySQL</span></div></div>
+      <div class="modal-section"><h4><i class="fas fa-star"></i> Features</h4><ul><li>Student profile creation and management</li><li>Course-based matching algorithm</li><li>Group chat and communication</li><li>Study session scheduling</li></ul></div>
+      <div class="modal-actions">
+        <a href="#" target="_blank" class="btn btn-primary"><i class="fab fa-github"></i> GitHub</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="modal4" onclick="closeModal('modal4')">
+    <div class="modal" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal('modal4')"><i class="fas fa-times"></i></button>
+      <div class="modal-icon"><i class="fas fa-heartbeat"></i></div>
+      <h2>Body Insight BMI Health Advisor</h2>
+      <div class="modal-section"><h4><i class="fas fa-exclamation-circle"></i> Problem</h4><p>People lacked accessible tools to track their health metrics and receive personalized health guidance based on their BMI and health data.</p></div>
+      <div class="modal-section"><h4><i class="fas fa-lightbulb"></i> Solution</h4><p>Created a health management system that calculates BMI, maintains health history, and delivers personalized recommendations.</p></div>
+      <div class="modal-section"><h4><i class="fas fa-code"></i> Technologies</h4><div class="project-tech"><span>PHP</span><span>MySQL</span><span>HTML</span><span>CSS</span></div></div>
+      <div class="modal-section"><h4><i class="fas fa-star"></i> Features</h4><ul><li>BMI calculator with health classification</li><li>Personal health record storage</li><li>Personalized health advice</li><li>Progress tracking over time</li></ul></div>
+      <div class="modal-actions">
+        <a href="#" target="_blank" class="btn btn-primary"><i class="fab fa-github"></i> GitHub</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="modal5" onclick="closeModal('modal5')">
+    <div class="modal" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal('modal5')"><i class="fas fa-times"></i></button>
+      <div class="modal-icon"><i class="fas fa-graduation-cap"></i></div>
+      <h2>Student Registration Management System</h2>
+      <div class="modal-section"><h4><i class="fas fa-exclamation-circle"></i> Problem</h4><p>Manual student registration processes were error-prone and lacked structure for managing student data efficiently.</p></div>
+      <div class="modal-section"><h4><i class="fas fa-lightbulb"></i> Solution</h4><p>Developed a robust OOP-based system with strong validation rules and clean architecture for student data management.</p></div>
+      <div class="modal-section"><h4><i class="fas fa-code"></i> Technologies</h4><div class="project-tech"><span>Java</span><span>OOP</span></div></div>
+      <div class="modal-section"><h4><i class="fas fa-star"></i> Features</h4><ul><li>Full CRUD operations for student records</li><li>OOP principles: abstraction, inheritance, encapsulation, polymorphism</li><li>Strong input validation and error handling</li><li>Clean modular architecture</li></ul></div>
+      <div class="modal-actions">
+        <a href="#" target="_blank" class="btn btn-primary"><i class="fab fa-github"></i> GitHub</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== EDUCATION ===== -->
+  <section class="section" id="education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My Background</span>
+        <h2 class="section-title">Education</h2>
+      </div>
+      <div class="education-card reveal">
+        <div class="edu-icon"><i class="fas fa-university"></i></div>
+        <div class="edu-info">
+          <h3>Bachelor of Science in Software Engineering</h3>
+          <p class="edu-school">University of Rwanda</p>
+          <p class="edu-date"><i class="fas fa-calendar"></i> Expected Graduation: 2026</p>
+          <div class="edu-courses">
+            <h4>Relevant Coursework</h4>
+            <div class="courses-grid">
+              <span><i class="fas fa-check"></i> Data Structures & Algorithms</span>
+              <span><i class="fas fa-check"></i> Database Systems</span>
+              <span><i class="fas fa-check"></i> Software Engineering</span>
+              <span><i class="fas fa-check"></i> Web Development</span>
+              <span><i class="fas fa-check"></i> Object-Oriented Programming</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CERTIFICATIONS ===== -->
+  <section class="section section-dark" id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Recognition & Growth</span>
+        <h2 class="section-title">Certifications & <span>Achievements</span></h2>
+      </div>
+      <div class="cert-grid">
+        <div class="cert-card reveal">
+          <div class="cert-icon"><i class="fas fa-globe"></i></div>
+          <h3>Internet Society</h3>
+          <p>Member & Certificate of Participation</p>
+          <span class="cert-badge">Active Member</span>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-icon"><i class="fas fa-crown"></i></div>
+          <h3>Aspire Leaders Program</h3>
+          <p>Global leadership development program by Aspire Institute</p>
+          <span class="cert-badge">2026</span>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-icon"><i class="fas fa-female"></i></div>
+          <h3>Code2Connect Her Fellowship</h3>
+          <p>Selected fellow at Solvit Africa for Python & Django development</p>
+          <span class="cert-badge">2026</span>
+        </div>
+      </div>
+
+      <h3 class="achievements-title"><i class="fas fa-trophy"></i> Key Achievements</h3>
+      <div class="achievements-list">
+        <div class="achievement-item reveal">
+          <div class="ach-icon"><i class="fas fa-award"></i></div>
+          <p>Selected for the Code2Connect Her Fellowship at Solvit Africa</p>
+        </div>
+        <div class="achievement-item reveal">
+          <div class="ach-icon"><i class="fas fa-medal"></i></div>
+          <p>Completed the Aspire Leaders Program</p>
+        </div>
+        <div class="achievement-item reveal">
+          <div class="ach-icon"><i class="fas fa-rocket"></i></div>
+          <p>Developed multiple academic and real-world software projects</p>
+        </div>
+        <div class="achievement-item reveal">
+          <div class="ach-icon"><i class="fas fa-search"></i></div>
+          <p>Currently conducting research within the Rwanda Revenue Authority</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GITHUB ===== -->
+  <section class="section" id="github">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Open Source</span>
+        <h2 class="section-title">GitHub <span>Activity</span></h2>
+      </div>
+      <div class="github-section reveal">
+        <div class="github-stats">
+          <div class="gh-stat"><i class="fab fa-github"></i><span class="gh-num">5+</span><span>Repositories</span></div>
+          <div class="gh-stat"><i class="fas fa-code-branch"></i><span class="gh-num">10+</span><span>Contributions</span></div>
+          <div class="gh-stat"><i class="fas fa-star"></i><span class="gh-num">5+</span><span>Projects</span></div>
+        </div>
+        <a href="https://github.com/Ishimwe-Marie-Joyeuse/" target="_blank" class="btn btn-primary github-btn">
+          <i class="fab fa-github"></i> View GitHub Profile
+        </a>
+        <img src="https://ghchart.rshah.org/6c63ff/Ishimwe-Marie-Joyeuse" alt="GitHub Contribution Graph" class="github-chart" onerror="this.style.display='none'" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section section-dark" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Let's Talk</span>
+        <h2 class="section-title">Get In <span>Touch</span></h2>
+      </div>
+      <p class="contact-intro reveal">I'm always interested in internship opportunities, software engineering roles, collaborations, and innovative technology projects.</p>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:mjoyeuseishimwe@gmail.com">mjoyeuseishimwe@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <h4>Phone</h4>
+              <a href="tel:+250785603473">+250 785 603 473</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
+            <div>
+              <h4>LinkedIn</h4>
+              <a href="https://www.linkedin.com/in/ishimwe-marie-joyeuse-055b84329/" target="_blank">linkedin.com/in/ishimwe-marie-joyeuse</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-github"></i></div>
+            <div>
+              <h4>GitHub</h4>
+              <a href="https://github.com/Ishimwe-Marie-Joyeuse/" target="_blank">github.com/Ishimwe-Marie-Joyeuse</a>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="name" placeholder="Your Name" required />
+            <label for="name">Your Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder="Your Email" required />
+            <label for="email">Your Email</label>
+          </div>
+          <div class="form-group">
+            <input type="text" id="subject" placeholder="Subject" required />
+            <label for="subject">Subject</label>
+          </div>
+          <div class="form-group">
+            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+            <label for="message">Your Message</label>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <div class="form-success" id="formSuccess"><i class="fas fa-check-circle"></i> Message sent successfully!</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-content">
+      <p class="footer-sub">Software Engineer · Backend Developer · Rwanda</p>
+      <div class="footer-links">
+        <a href="mailto:mjoyeuseishimwe@gmail.com"><i class="fas fa-envelope"></i> mjoyeuseishimwe@gmail.com</a>
+        <a href="https://github.com/Ishimwe-Marie-Joyeuse/" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+        <a href="https://www.linkedin.com/in/ishimwe-marie-joyeuse-055b84329/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+      </div>
+      <p class="footer-copyright">&copy; 2026 Ishimwe Marie Joyeuse. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top"><i class="fas fa-chevron-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
